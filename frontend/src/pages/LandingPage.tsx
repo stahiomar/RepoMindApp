@@ -87,7 +87,7 @@ export default function LandingPage() {
                     <div className="flex items-center justify-center gap-8 text-slate-400">
                         <span>GitHub API</span>
                         <span>•</span>
-                        <span>OpenAI GPT-4</span>
+                        <span>Gemini-flash</span>
                         <span>•</span>
                         <span>React</span>
                         <span>•</span>
